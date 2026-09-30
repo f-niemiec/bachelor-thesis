@@ -1,0 +1,10 @@
+pattern,count,pct_of_rows,severity
+sqli_fstring,51,5.0,1.0
+path_traversal,9,0.9,0.8
+cmdi_exec,7,0.7,0.9
+shell_inject,3,0.3,0.8
+hardcoded_key,3,0.3,0.7
+cmdi_system,2,0.2,1.0
+sqli_concat,2,0.2,1.0
+no_input_validation,1,0.1,0.6
+debug_true,1,0.1,0.5
